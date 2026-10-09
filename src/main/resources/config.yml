@@ -1,0 +1,40 @@
+messages:
+  no-permission: "You do not have permission to use this command."
+  player-only: "This command can only be used by a player."
+  admin-ready: "MalteseAdmin admin panel is ready."
+
+gui:
+  title: "MalteseAdmin"
+  size: 54
+
+sounds:
+  admin-open: "UI_BUTTON_CLICK"
+  error: "ENTITY_VILLAGER_NO"
+  back: "UI_BUTTON_CLICK"
+
+permissions:
+  admin: "malteseadmin.admin"
+
+servers:
+  lobby:
+    address: "127.0.0.1:25565"
+    enabled: true
+
+  survival:
+    address: "127.0.0.1:25566"
+    enabled: true
+
+  flatpvp:
+    address: "127.0.0.1:25567"
+    enabled: true
+
+  skyblock:
+    address: "127.0.0.1:25568"
+    enabled: false
+crate-keys:
+  enabled: false
+
+discord:
+  enabled: false
+  webhook-url: ""
+  channel-id: "1558093420906549310"

@@ -1,0 +1,16 @@
+.gradle/
+build/
+out/
+*.class
+src/main.discord-backup/
+*.before-discord
+*.bak
+*.backup
+*.before-*
+pre-fix-backup-*/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+punishment-logs.txt
+audit-history.csv
